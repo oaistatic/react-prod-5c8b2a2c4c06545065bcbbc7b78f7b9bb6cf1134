@@ -1,0 +1,2 @@
+import{j as e}from"./2340486e-h114sxj33pi48cph.js";import{g as i}from"./6fd89734-otfk9dsgab664vd5.js";import{bi as x,dg as a}from"./1a7ebd5f-braczlxmyv7rvg9t.js";import{q as c}from"./4813494d-e77nma1i78t6lvj8.js";const l={pptx:a,xlsx:x},g=({fileName:t})=>{if(!t)return null;const s=i(t),n=s?l[s]:null,o=s==="xlsx",r=s==="pptx";return n?e.jsx("div",{className:c("rounded-md p-1",o&&"bg-[#04b84c]",r&&"bg-orange-300"),children:e.jsx(n,{className:"m-0 size-4 text-white"})}):null};export{g as F};
+//# sourceMappingURL=14f71e20-msxjdbdwq20vwuuj.js.map

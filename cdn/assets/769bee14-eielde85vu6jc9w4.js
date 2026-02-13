@@ -1,0 +1,2 @@
+import{c as e}from"./f0a0a9e6-hxiilg23z56l05pb.js";import"./2340486e-h114sxj33pi48cph.js";const h=e("CalendarCheck",[["path",{d:"M8 2v4",key:"1cmpym"}],["path",{d:"M16 2v4",key:"4m81vk"}],["rect",{width:"18",height:"18",x:"3",y:"4",rx:"2",key:"1hopcy"}],["path",{d:"M3 10h18",key:"8toen8"}],["path",{d:"m9 16 2 2 4-4",key:"19s6y9"}]]);export{h as default};
+//# sourceMappingURL=769bee14-eielde85vu6jc9w4.js.map

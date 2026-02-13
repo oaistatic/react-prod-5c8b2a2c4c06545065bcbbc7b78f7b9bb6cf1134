@@ -1,0 +1,2 @@
+import{c as e}from"./f0a0a9e6-hxiilg23z56l05pb.js";import"./2340486e-h114sxj33pi48cph.js";const h=e("InspectionPanel",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M7 7h.01",key:"7u93v4"}],["path",{d:"M17 7h.01",key:"14a9sn"}],["path",{d:"M7 17h.01",key:"19xn7k"}],["path",{d:"M17 17h.01",key:"1sd3ek"}]]);export{h as default};
+//# sourceMappingURL=14efbddc-ctq98omhv2a0nrcx.js.map

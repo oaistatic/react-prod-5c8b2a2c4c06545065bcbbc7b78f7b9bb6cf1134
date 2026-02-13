@@ -1,0 +1,2 @@
+import{c as t}from"./f0a0a9e6-hxiilg23z56l05pb.js";import"./2340486e-h114sxj33pi48cph.js";const p=t("Antenna",[["path",{d:"M2 12 7 2",key:"117k30"}],["path",{d:"m7 12 5-10",key:"1tvx22"}],["path",{d:"m12 12 5-10",key:"ev1o1a"}],["path",{d:"m17 12 5-10",key:"1e4ti3"}],["path",{d:"M4.5 7h15",key:"vlsxkz"}],["path",{d:"M12 16v6",key:"c8a4gj"}]]);export{p as default};
+//# sourceMappingURL=cb3aff90-6c28n82sn9cpacce.js.map

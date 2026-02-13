@@ -1,0 +1,2 @@
+import{c as t}from"./f0a0a9e6-hxiilg23z56l05pb.js";import"./2340486e-h114sxj33pi48cph.js";const e=t("List",[["path",{d:"M3 12h.01",key:"nlz23k"}],["path",{d:"M3 18h.01",key:"1tta3j"}],["path",{d:"M3 6h.01",key:"1rqtza"}],["path",{d:"M8 12h13",key:"1za7za"}],["path",{d:"M8 18h13",key:"1lx6n3"}],["path",{d:"M8 6h13",key:"ik3vkj"}]]);export{e as default};
+//# sourceMappingURL=ee06e332-nh7e3vqqzoy8n3k9.js.map

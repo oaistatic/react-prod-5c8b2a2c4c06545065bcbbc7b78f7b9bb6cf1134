@@ -1,0 +1,2 @@
+import{R as i}from"./4813494d-e77nma1i78t6lvj8.js";import{z as s,r as m}from"./2340486e-h114sxj33pi48cph.js";const d=(r,e)=>{const{data:o,isLoading:t,error:n}=s({queryKey:["cancellationPromotion"],queryFn:async()=>i.safeGet("/promotions/cp",{parameters:{query:{account_id:r}}}),enabled:e});return{cancellationPromoMetadata:m.useMemo(()=>{var a;return!(o!=null&&o.metadata)||((a=o.metadata.duration)==null?void 0:a.period)!=="month"?null:o.metadata},[o]),isCancelPromoLoading:t,promoError:n}};export{d as u};
+//# sourceMappingURL=fc6d0fde-c1mhwf2z2nzmymuh.js.map

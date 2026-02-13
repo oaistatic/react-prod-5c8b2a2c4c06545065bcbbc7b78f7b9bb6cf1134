@@ -1,0 +1,2 @@
+import{X as s,Y as n,j as e}from"./2340486e-h114sxj33pi48cph.js";import{cN as a}from"./1a7ebd5f-braczlxmyv7rvg9t.js";import{nf as r}from"./4813494d-e77nma1i78t6lvj8.js";const c=s(function(){const t=n();return e.jsx(i,{loaderData:t})});function i({loaderData:o}){const t=r();return e.jsx(a,{attachments:o.postWithProfile.post.attachments,clientThreadId:t,className:"h-full"})}const f=()=>[{title:"ChatGPT Post Cover Image"},{name:"robots",content:"noindex,nofollow"}];export{c as default,f as meta};
+//# sourceMappingURL=720f3e33-hwzirc0qhyycuvbb.js.map

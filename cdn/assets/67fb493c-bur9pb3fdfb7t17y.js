@@ -1,0 +1,2 @@
+import{c1 as s,d as i,aY as o,kp as n}from"./4813494d-e77nma1i78t6lvj8.js";import"./2340486e-h114sxj33pi48cph.js";const t=s(()=>i(null)),p=s(e=>o(()=>t(e)!=null)),c=["midi","microphone","local-network-access"],d=(e,r)=>{const a=[];return e&&a.push(...c),r.distributionChannel===n.OPENAI&&a.push("clipboard-read","clipboard-write","microphone","camera","web-share","fullscreen"),Array.from(new Set(a))};export{t as e,d as g,p as i};
+//# sourceMappingURL=67fb493c-bur9pb3fdfb7t17y.js.map

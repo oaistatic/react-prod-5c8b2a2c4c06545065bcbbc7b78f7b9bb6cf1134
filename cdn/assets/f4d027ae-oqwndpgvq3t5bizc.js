@@ -1,0 +1,2 @@
+import{X as o,Y as n,j as a}from"./2340486e-h114sxj33pi48cph.js";import{cN as r}from"./1a7ebd5f-braczlxmyv7rvg9t.js";import{nf as s}from"./4813494d-e77nma1i78t6lvj8.js";const c=o(function(){const{attachment:t}=n(),e=s();return a.jsx(r,{attachments:[t],clientThreadId:e,className:"h-full"})}),f=()=>[{title:"ChatGPT Conversation Cover Image"},{name:"robots",content:"noindex,nofollow"}];export{c as default,f as meta};
+//# sourceMappingURL=f4d027ae-oqwndpgvq3t5bizc.js.map

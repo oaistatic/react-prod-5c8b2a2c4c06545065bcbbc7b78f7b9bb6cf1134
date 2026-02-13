@@ -1,0 +1,2 @@
+import{j as n}from"./2340486e-h114sxj33pi48cph.js";import{r as s,C as m}from"./0cb8459d-iw7bsldrbfmdy172.js";import{u as a}from"./bb47c0a1-nf7pyzaiqr4mjcie.js";import"./4813494d-e77nma1i78t6lvj8.js";import"./1a7ebd5f-braczlxmyv7rvg9t.js";const x=({components:r})=>{const{theme:t}=a(),e=t!=null?t:0,o=r[e];return n.jsx(n.Fragment,{children:o?s(o,m):null})};export{x as default};
+//# sourceMappingURL=a530b024-iayg87mibmpa86hg.js.map

@@ -1,0 +1,2 @@
+import{h as m}from"./ac827dee-ln2avcdldzqjhiyg.js";import{B as n}from"./1a7ebd5f-braczlxmyv7rvg9t.js";import"./4813494d-e77nma1i78t6lvj8.js";import"./2340486e-h114sxj33pi48cph.js";const h=(c={})=>{var i;const o=new Set((i=c.preserve)!=null?i:[]);return l=>{n(l,"textDirective",(s,t,r)=>{if(!m.includes(s.name)||o.has(s.name)||!r||typeof t!="number")return;const e=r.children[t-1];e&&e.type==="text"&&e.value.endsWith(" ")&&(e.value=e.value.slice(0,-1)),r.children.splice(t,1)})}};export{h as stripDirectivePlugin};
+//# sourceMappingURL=200313d5-mqmvovn3k9w5s4g5.js.map

@@ -1,0 +1,2 @@
+import{n as p,j as u}from"./2340486e-h114sxj33pi48cph.js";import{fI as l,rG as r,rH as m}from"./4813494d-e77nma1i78t6lvj8.js";import{cV as R,cW as c,cX as d}from"./1a7ebd5f-braczlxmyv7rvg9t.js";function y({gizmoId:e,onClose:s}){const{data:t}=l(e),{data:o}=R(r.Gizmo),a=p(),n=c(a,e,r.Gizmo,m.GPTs);if(o==null)return null;const i=t!=null?"Report ".concat(t.gizmo.display.name):"Report";return u.jsx(d,{reasons:o.reasons,submitReport:n,title:i,onClose:s,header:o.header,subHeader:o.header_explanation})}export{y as G};
+//# sourceMappingURL=75ec7fd7-di3pl8q9c5o3030s.js.map
